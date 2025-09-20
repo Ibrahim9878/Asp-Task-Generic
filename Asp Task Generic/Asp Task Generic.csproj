@@ -14,4 +14,9 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\AspTaskGeneric_DAL\AspTaskGeneric_DAL.csproj" />
+    <ProjectReference Include="..\AspTaskGeneric_Domain\AspTaskGeneric_Domain.csproj" />
+  </ItemGroup>
+
 </Project>
